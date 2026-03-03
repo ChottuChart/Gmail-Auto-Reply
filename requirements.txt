@@ -1,5 +1,0 @@
-streamlit
-groq
-requests
-pandas
-openpyxl
